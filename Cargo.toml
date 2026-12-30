@@ -1,0 +1,13 @@
+[package]
+name = "lets_dance"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[[bin]]
+name = "lets_dance"
+path = "src/main.rs"
+
+[build-dependencies]
